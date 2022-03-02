@@ -1,0 +1,1 @@
+Xem thêm [Tài liệu ngôn ngữ C](https://en.cppreference.com/w/c/keyword) cho **Từ khoá trong ngôn ngữ C**
